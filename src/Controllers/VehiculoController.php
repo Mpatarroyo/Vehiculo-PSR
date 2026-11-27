@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Controller;
+namespace Controllers;
 
-use DataBase\Models\Vehiculo;
-use DataBase\Models\Auto;
-use DataBase\Models\Moto;
-use View\VistaVehiculo;
+use Models\Vehiculo;
+use Models\Auto;
+use Models\Moto;
+use Views\VistaVehiculo;
 
 
 class VehiculoController
